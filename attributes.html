@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Attributes</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+$(document).ready(function(){
+
+  // set attribute
+  $("#setLink").click(function(){
+    $("#myLink").attr("href","https://www.google.com");
+    $("#myLink").text("Go to Google");
+  });
+
+  // remove attribute
+  $("#removeLink").click(function(){
+    $("#myLink").removeAttr("href");
+    $("#myLink").text("(link removed)");
+  });
+
+  // prop - check the checkbox
+  $("#checkBtn").click(function(){
+    $("#agree").prop("checked", true);
+  });
+
+  // uncheck
+  $("#uncheckBtn").click(function(){
+    $("#agree").prop("checked", false);
+  });
+
+  // val - read input
+  $("#showVal").click(function(){
+    var entered = $("#city").val();
+    alert("You entered: " + entered);
+  });
+
+});
+</script>
+</head>
+<body>
+
+<a id="myLink">Click Here</a>
+<br><br>
+<button id="setLink">Set Link</button>
+<button id="removeLink">Remove Link</button>
+
+<br><br>
+<input type="checkbox" id="agree"> I agree to the terms
+<br><br>
+<button id="checkBtn">Check</button>
+<button id="uncheckBtn">Uncheck</button>
+
+<br><br>
+<input type="text" id="city" placeholder="Enter city name">
+<button id="showVal">Show Value</button>
+
+</body>
+</html>

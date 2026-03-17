@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Effects</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+$(document).ready(function(){
+
+  $("#hideBtn").click(function(){
+    $("#square").hide(400);
+  });
+
+  $("#showBtn").click(function(){
+    $("#square").show(400);
+  });
+
+  $("#toggleBtn").click(function(){
+    $("#square").toggle(400);
+  });
+
+  $("#fadeOutBtn").click(function(){
+    $("#square").fadeOut(600);
+  });
+
+  $("#fadeInBtn").click(function(){
+    $("#square").fadeIn(600);
+  });
+
+  $("#slideDownBtn").click(function(){
+    $("#square").slideDown(500);
+  });
+
+  $("#slideUpBtn").click(function(){
+    $("#square").slideUp(500);
+  });
+
+  // animate - move right and reduce opacity
+  $("#moveBtn").click(function(){
+    $("#square").animate({ left:"250px", opacity:"0.4" }, 700);
+  });
+
+  // reset position
+  $("#resetBtn").click(function(){
+    $("#square").animate({ left:"0px", opacity:"1" }, 700);
+  });
+
+});
+</script>
+</head>
+<body>
+
+<button id="hideBtn">Hide</button>
+<button id="showBtn">Show</button>
+<button id="toggleBtn">Toggle</button>
+<button id="fadeOutBtn">Fade Out</button>
+<button id="fadeInBtn">Fade In</button>
+<button id="slideUpBtn">Slide Up</button>
+<button id="slideDownBtn">Slide Down</button>
+<button id="moveBtn">Move</button>
+<button id="resetBtn">Reset</button>
+
+<br><br>
+<div id="square" style="width:100px;height:100px;background:steelblue;position:relative;"></div>
+
+</body>
+</html>

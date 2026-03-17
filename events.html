@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Events</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+$(document).ready(function(){
+
+  // click
+  $("#msgBtn").click(function(){
+    $("#output").text("Button was clicked!");
+  });
+
+  // double click
+  $("#dblBtn").dblclick(function(){
+    $("#output").text("Double clicked!");
+  });
+
+  // hover (mouseenter / mouseleave)
+  $("#colorBox").mouseenter(function(){
+    $(this).css("background","orange");
+  });
+
+  $("#colorBox").mouseleave(function(){
+    $(this).css("background","skyblue");
+  });
+
+  // keyup - live typing
+  $("#searchBox").keyup(function(){
+    var typed = $(this).val();
+    $("#typed").text("You typed: " + typed);
+  });
+
+  // focus and blur
+  $("#email").focus(function(){
+    $(this).css("border","2px solid green");
+  });
+
+  $("#email").blur(function(){
+    $(this).css("border","");
+  });
+
+});
+</script>
+</head>
+<body>
+
+<button id="msgBtn">Click Me</button>
+<button id="dblBtn">Double Click Me</button>
+<p id="output"></p>
+
+<br>
+<div id="colorBox" style="width:150px;height:80px;background:skyblue;text-align:center;line-height:80px;">
+  Hover here
+</div>
+
+<br>
+<input type="text" id="searchBox" placeholder="Type something...">
+<p id="typed"></p>
+
+<br>
+<input type="text" id="email" placeholder="Email (click to focus)">
+
+</body>
+</html>

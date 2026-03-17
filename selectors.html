@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Selectors</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+$(document).ready(function(){
+
+  // element selector
+  $("h2").css("color","darkblue");
+
+  // id selector
+  $("#note").css("background","lightyellow");
+
+  // class selector
+  $(".marked").css("color","crimson");
+
+  // multiple selector
+  $("h3, h4").css("color","teal");
+
+  // descendant selector
+  $("section p").css("border","1px solid gray");
+
+  // child selector
+  $("section > h4").css("background","#e0f0ff");
+
+  // adjacent sibling
+  $("h3 + p").css("font-weight","bold");
+
+  // general sibling
+  $("h2 ~ p").css("font-style","italic");
+
+
+  // filter selectors
+  $("p:first").css("background","#ffc");
+  $("p:last").css("background","#cfc");
+  $("p:eq(1)").css("font-size","18px");
+  $("p:even").css("color","purple");
+  $("p:odd").css("color","chocolate");
+  $("p:not(.marked)").css("border-left","3px solid orange");
+
+
+  // attribute selectors
+  $("[name]").css("border","2px solid steelblue");
+  $("[type=text]").css("background","#fffbe6");
+  $("[type^=e]").css("color","green");
+  $("[type$=il]").css("background","#f0f0f0");
+  $("[type*=as]").css("font-weight","bold");
+
+});
+</script>
+</head>
+<body>
+
+<h2>Selectors Demo</h2>
+
+<p id="note">This is note paragraph</p>
+<p class="marked">This is marked</p>
+<p>Normal para 1</p>
+<p>Normal para 2</p>
+<p class="marked">Another marked</p>
+
+<h3>Section Heading</h3>
+<p>Para after h3</p>
+
+<section>
+  <h4>Sub section</h4>
+  <p>Inside section</p>
+  <div>
+    <p>Nested inside div</p>
+  </div>
+</section>
+
+<br>
+<input type="text" name="username" placeholder="Username"> <br><br>
+<input type="email" name="mail" placeholder="Email"> <br><br>
+<input type="password" name="pass" placeholder="Password"> <br><br>
+
+</body>
+</html>

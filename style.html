@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Style</title>
+
+<style>
+.active {
+  background: #d4edda;
+  font-size: 18px;
+  font-weight: bold;
+}
+</style>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+$(document).ready(function(){
+
+  $("#changeColor").click(function(){
+    $("li").css("color","darkred");
+  });
+
+  $("#addCls").click(function(){
+    $("li").addClass("active");
+  });
+
+  $("#removeCls").click(function(){
+    $("li").removeClass("active");
+  });
+
+  $("#toggleCls").click(function(){
+    $("li").toggleClass("active");
+  });
+
+  // read css value
+  $("#readCss").click(function(){
+    var size = $("li:first").css("font-size");
+    alert("Font size of first item: " + size);
+  });
+
+});
+</script>
+</head>
+<body>
+
+<ul>
+  <li>Item One</li>
+  <li>Item Two</li>
+  <li>Item Three</li>
+</ul>
+
+<button id="changeColor">Change Color</button>
+<button id="addCls">Add Class</button>
+<button id="removeCls">Remove Class</button>
+<button id="toggleCls">Toggle Class</button>
+<button id="readCss">Read CSS</button>
+
+</body>
+</html>

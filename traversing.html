@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Traversing</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+$(document).ready(function(){
+
+  // parent
+  $("#t1").click(function(){
+    $("p").parent().css("border","2px dashed blue");
+  });
+
+  // children
+  $("#t2").click(function(){
+    $("#container").children().css("background","#fffacd");
+  });
+
+  // siblings
+  $("#t3").click(function(){
+    $("h4").siblings().css("color","green");
+  });
+
+  // next
+  $("#t4").click(function(){
+    $("h4").next().css("font-size","20px");
+  });
+
+  // prev
+  $("#t5").click(function(){
+    $("h4").prev().css("color","red");
+  });
+
+  // find
+  $("#t6").click(function(){
+    $("#container").find("span").css("background","pink");
+  });
+
+});
+</script>
+</head>
+<body>
+
+<div id="container">
+  <p>First paragraph</p>
+  <h4>Some heading</h4>
+  <p>Second paragraph <span>with span</span></p>
+  <ul>
+    <li>List item</li>
+  </ul>
+</div>
+
+<br>
+<button id="t1">parent()</button>
+<button id="t2">children()</button>
+<button id="t3">siblings()</button>
+<button id="t4">next()</button>
+<button id="t5">prev()</button>
+<button id="t6">find()</button>
+
+</body>
+</html>
